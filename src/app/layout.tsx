@@ -10,13 +10,34 @@ import "./globals.css";
 const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin"] });
 const quicksand = Quicksand({ variable: "--font-quicksand", subsets: ["latin"] });
 
+/**
+ * Uma frase só, usada na aba do navegador, na prévia do link e no cartão
+ * compartilhado. Fica aqui em cima para não divergir entre os três.
+ */
+const DESCRICAO =
+  "Autoavaliação de saúde anônima para profissionais da Fundação CASA, com orientações práticas e rede de apoio na sua região.";
+
 export const metadata: Metadata = {
   title: {
     default: "Por Inteiro — um olhar para a saúde de quem cuida",
     template: "%s · Por Inteiro",
   },
-  description:
-    "Autoavaliação de saúde anônima para profissionais da Fundação CASA, com orientações práticas e rede de apoio na sua região.",
+  description: DESCRICAO,
+  // Sem estas tags, cada aplicativo monta a prévia do link como quiser. Como o
+  // convite circula por link e QR code, o cartão precisa dizer o mesmo em todo
+  // lugar — e dizer logo que é anônimo, que é o que decide quem responde.
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: "Por Inteiro",
+    title: "Por Inteiro — um olhar para a saúde de quem cuida",
+    description: DESCRICAO,
+  },
+  twitter: {
+    card: "summary",
+    title: "Por Inteiro — um olhar para a saúde de quem cuida",
+    description: DESCRICAO,
+  },
   // O conteúdo é de uso interno e sempre associado a dados de saúde: nada aqui
   // deve ser indexado por buscador.
   robots: { index: false, follow: false },
