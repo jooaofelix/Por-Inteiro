@@ -1,8 +1,8 @@
 /**
- * Conteúdo do autodiagnóstico.
+ * Conteúdo da autoavaliação.
  *
  * É um instrumento de AUTOAVALIAÇÃO e encaminhamento, não um teste
- * diagnóstico. Os itens são inspirados no formato de escalas de rastreio
+ * clínico. Os itens são inspirados no formato de escalas de rastreio
  * conhecidas (frequência nas últimas duas semanas, itens positivos e
  * negativos misturados), mas foram escritos para a rotina de quem trabalha na
  * socioeducação. Nenhum resultado aqui substitui avaliação profissional, e a

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s · Por Inteiro",
   },
   description:
-    "Autodiagnóstico de saúde anônimo para profissionais da Fundação CASA, com orientações práticas e rede de apoio na sua região.",
+    "Autoavaliação de saúde anônima para profissionais da Fundação CASA, com orientações práticas e rede de apoio na sua região.",
   // O conteúdo é de uso interno e sempre associado a dados de saúde: nada aqui
   // deve ser indexado por buscador.
   robots: { index: false, follow: false },
@@ -58,8 +58,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               funciona 24 horas. Em emergência, ligue 192 (SAMU).
             </p>
             <p>
-              O Por Inteiro é uma ferramenta de autocuidado e encaminhamento. Não faz
-              diagnóstico nem substitui atendimento profissional.
+              O Por Inteiro é uma autoavaliação, com orientação e encaminhamento. Não
+              substitui atendimento profissional.
             </p>
             <p className="pt-2">
               <Link href="/admin" className="hover:text-acento-texto">

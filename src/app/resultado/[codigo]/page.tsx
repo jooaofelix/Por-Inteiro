@@ -64,8 +64,9 @@ export default async function PaginaResultado({
         <p className="text-sm text-texto-suave">Respondido em {dataFormatada}</p>
         <h1 className="mt-1 text-3xl font-bold">Seu retrato de hoje</h1>
         <p className="mt-3 text-texto-suave">
-          Isto é uma fotografia das últimas duas semanas, não um diagnóstico. Serve para
-          você enxergar onde apertar o cuidado — e onde você já está indo bem.
+          Isto é uma autoavaliação: uma fotografia das últimas duas semanas, não uma
+          avaliação profissional. Serve para você enxergar onde apertar o cuidado — e
+          onde você já está indo bem.
         </p>
 
         <div className="mt-6 rounded-xl border border-borda bg-cartao p-5">
@@ -194,8 +195,9 @@ export default async function PaginaResultado({
       </section>
 
       <p className="text-sm text-texto-suave">
-        O Por Inteiro não faz diagnóstico. Se algo aqui bateu forte, leve este retrato
-        para um profissional de saúde — ele ajuda a começar a conversa.
+        O Por Inteiro é uma autoavaliação, não uma avaliação profissional. Se algo aqui
+        bateu forte, leve este retrato para um profissional de saúde — ele ajuda a
+        começar a conversa.
       </p>
     </div>
   );

@@ -1,5 +1,5 @@
 /**
- * Pontuação do autodiagnóstico e montagem da devolutiva.
+ * Pontuação da autoavaliação e montagem da devolutiva.
  *
  * Régua: cada item vale de 0 a 4. Itens negativos são invertidos, de forma que
  * o escore final de cada dimensão vai de 0 a 100 e MAIOR É SEMPRE MELHOR.

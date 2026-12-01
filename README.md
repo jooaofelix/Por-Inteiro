@@ -4,7 +4,7 @@
 
 **Um olhar para a saúde de quem cuida.**
 
-Autodiagnóstico de saúde anônimo para profissionais da Fundação CASA, com
+Autoavaliação de saúde anônima para profissionais da Fundação CASA, com
 devolutiva prática e encaminhamento para a rede de apoio da região.
 
 </div>
@@ -297,6 +297,6 @@ tamanho e `du` sobre a pasta diz o que engordou.
 
 ---
 
-O Por Inteiro é uma ferramenta de autocuidado e encaminhamento. **Não faz
-diagnóstico e não substitui atendimento profissional.**
+O Por Inteiro é uma autoavaliação, com orientação e encaminhamento. **Não
+substitui atendimento profissional.**
 Se você está em sofrimento, o CVV atende no **188**, 24 horas, de graça.
